@@ -1,10 +1,12 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
-title: "Secure Cargo Tracking and Monitoring System Threat Model"
-version: v0.1
-date-released: 2026-11-10
+title: "Cargo Secure Tracking and Monitoring System: Threat Model and Reference Architecture"
+version: v0.2            # the version you are citing
+doi: 10.5281/zenodo.XXXXXXX   # DOI from the Zenodo page
+date-released: YYYY-MM-DD     # the release date shown on GitHub
 authors:
   - family-names: "Zaheer"
     given-names: "Muhammad Amman"
     orcid: "https://orcid.org/0000-0001-8803-8158"
 license: MIT
+repository-code: "https://github.com/AmmanKhan/Cargo-Secure-Tracking-Monitoring-System"
