@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 title: "Cargo Secure Tracking and Monitoring System: Threat Model and Reference Architecture"
 version: v0.2            # the version you are citing
-doi: 10.5281/zenodo.XXXXXXX   # DOI from the Zenodo page
-date-released: YYYY-MM-DD     # the release date shown on GitHub
+doi: 10.5281/zenodo.24425301   # DOI from the Zenodo page
+date-released: 2026-11-10     # the release date shown on GitHub
 authors:
   - family-names: "Zaheer"
     given-names: "Muhammad Amman"
