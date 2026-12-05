@@ -1,6 +1,6 @@
 # CTS Threat Model: attack paths, trust boundaries and mitigations
 
-Secure Cargo Tracking and Monitoring for Small and Mid-Sized Freight Operators. Open reference architecture, draft v0.1.
+Secure Cargo Tracking and Monitoring for Small and Mid-Sized Freight Operators. Open reference architecture, draft v0.3.
 
 Methods: STRIDE, OWASP ASVS and API Top 10, NIST CSF 2.0, LINDDUN.
 
@@ -49,7 +49,7 @@ Trusted private network.
 Restricted.
 
 - **Malicious insider (AP5):** Bypasses the services.
-- **Data access layer (AP5):** Least-privilege service accounts, parameterised queries, no direct database logins.
+- **Data access layer (AP5):** Least-privilege service accounts, parameterized queries, no direct database logins.
 - **Shipment and cargo DB:** Encrypted at rest.
 - **User and company DB:** Driver personal data encrypted.
 - **GPS and location DB:** One company per tenant.
@@ -124,7 +124,7 @@ Risk ratings are indicative (likelihood x impact) and must be validated for each
 - **Weak component:** Data access layer, shipment database, audit log.
 - **Impact:** Falsified records, lost evidence, legal and regulatory exposure.
 - **Risk:** HIGH -> LOW
-- **Mitigation:** Least-privilege service accounts. Parameterised queries. Append-only, hash-chained audit log. Separation of duties. SIEM alerts on direct access.
+- **Mitigation:** Least-privilege service accounts. Parameterized queries. Append-only, hash-chained audit log. Separation of duties. SIEM alerts on direct access.
 - **Standards:** ASVS: validation, logging. API8, NIST CSF: PR.AA, DE.CM.
 
 ### AP6: DDoS and API abuse
