@@ -3,7 +3,7 @@
 An open threat model and secure reference architecture for cargo tracking and monitoring, for small and mid-size freight carriers, brokers and logistics companies with no security team.
 
 **Author:** Muhammad Amman Zaheer ([ORCID 0000-0001-8803-8158](https://orcid.org/0000-0001-8803-8158))
-**DOI:** [10.5281/zenodo.24425301](https://doi.org/10.5281/zenodo.24425301)
+**DOI:** [10.5281/zenodo.24108148](https://doi.org/10.5281/zenodo.24108148)
 
 ## Who this is for
 - Small trucking and carrier companies
