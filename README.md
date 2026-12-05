@@ -34,7 +34,7 @@ CTS keeps its own model. This table only adds the US names.
 Read the diagram first to see where your own systems fit, then work through the threats in `threat-model.md` in order and apply the mitigations that match your setup.
 
 ## How to cite
-Zaheer, M. A. (2026). *Cargo Secure Tracking and Monitoring System: Threat Model and Reference Architecture* (v0.2). Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX
+Zaheer, M. A. (2026). *Cargo Secure Tracking and Monitoring System: Threat Model and Reference Architecture* (v0.3). Zenodo. https://doi.org/10.5281/zenodo.24108148
 
 GitHub also shows a "Cite this repository" button, generated from `CITATION.cff`.
 
